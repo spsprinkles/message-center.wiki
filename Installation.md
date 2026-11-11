@@ -1,5 +1,3 @@
-# Installation
-
 ## Download the Latest Release
 
 Download the latest solution files from the [Message Center releases](https://github.com/spsprinkles/message-center/releases) page. Each release includes the flow packages for every supported environment.
