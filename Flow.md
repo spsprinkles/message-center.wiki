@@ -2,6 +2,13 @@
 
 The application uses two Power Automate Flows to retrieve data from the API call and add items to the SharePoint list.  There is a separate Power Automate Flow used to clean up items older than 60 days.  The `Message Center` releases can be found [here](https://github.com/spsprinkles/message-center/releases).   Download the appropriate files for your environment and ensure to download the Clean Up zip file as well.  The Clean Up flow will ensure your SPO list does not grow too large. 
 
+[IMPORTANT]
+> The flow will require an application registration with the following permissions to the Graph API:
+
+* ServiceMessage.Read.All
+
+Be sure to make modifications needed for **Higher Impact Levels** as described [here](installation#higher-impact-levels)
+
 ### Import Flow Package
 
 Access your flow environment. Click on `My flows` from the left navigation. Once the page loads, click on `Import Package (Legacy)` to import the flow to your environment. You will need to complete the following for both of the flow packages.
