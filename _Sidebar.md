@@ -1,3 +1,6 @@
 ### [[Home]]
 ### [[Installation]]
+### [[SPFx Solution]]
+### [[Flows]]
+### [[Clean Up Flow]]
 ### [[User Guide]]
