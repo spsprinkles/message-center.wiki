@@ -133,7 +133,7 @@ This action requests an OAuth access token for Microsoft Graph. Check the **scop
 | GCC High | `https://graph.microsoft.us/.default` |
 | DoD | `https://dod-graph.microsoft.us/.default` |
 
-> **Note:** For GCC High and DoD, the token endpoint must also use `https://login.microsoftonline.us` instead of `https://login.microsoftonline.com`.
+> **Note:** For GCC High and DoD, the token endpoint must also use `https://login.microsoftonline.us` instead of `https://login.microsoftonline.com`.  For higher impact levels, please refer to your documentation for appropriate endpoints.
 
 #### Get Message Item
 
