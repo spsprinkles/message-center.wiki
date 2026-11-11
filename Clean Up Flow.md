@@ -1,5 +1,8 @@
 ## Message Center Cleanup Flow
 
+[IMPORTANT]
+> Be sure to make modifications needed for **Higher Impact Levels** as described [here](installation#higher-impact-levels)
+
 ##### Recurrence
 
 The default is set to run at `10PM every day`.
