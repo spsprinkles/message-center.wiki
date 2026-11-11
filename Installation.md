@@ -22,7 +22,7 @@ Access the site to store the Message Center items.
 
 ### Install List
 
-On initial load of the app, it will show you the installation dialog for creating the list. Click on `Install` to create the list.  This is required to store `Message Center` data to display on the app.
+On initial load of the app, it will show you the installation dialog for creating the list. Click on `Install` to create the list.  This is required to store `Message Center` data to display on the app.  
 
 #### Security
 
@@ -32,13 +32,17 @@ Once the list is installed, the security dialog will be displayed. This app will
 
 Review the webpart configuration options and save/publish the page.
 
-## Flows
+ 
 
-### Overview
+### Requirements
 
-The application uses two Power Automate Flows to retrieve data from the API call and add items to the SharePoint list.  There is a separate Power Automate Flow used to clean up items older than 60 days.  The `Message Center` releases can be found [here](https://github.com/spsprinkles/message-center/releases).   Download the appropriate files for your environment and ensure to download the Clean Up zip file as well.  The Clean Up flow will ensure your SPO list does not grow too large.  
+The flow will require an application registration with the following permissions to the Graph API:
 
-#### Default Environment
+* ServiceMessage.Read.All
+
+## Environments
+
+#### Default Environment (Commercial & GCC)
 
 * MessageCenter.zip
 * MessageCenterCleanup.zip
@@ -71,11 +75,11 @@ For higher impace levels, it is important **before** you try to import the zip f
 3. Repeat for the two other **OpenAPIConnection** sections in the definition.json file.
 4. Save the file.
 
-#### Requirements
+## Flows
 
-The flow will require an application registration with the following permissions to the Graph API:
+### Overview
 
-* ServiceMessage.Read.All
+The application uses two Power Automate Flows to retrieve data from the API call and add items to the SharePoint list.  There is a separate Power Automate Flow used to clean up items older than 60 days.  The `Message Center` releases can be found [here](https://github.com/spsprinkles/message-center/releases).   Download the appropriate files for your environment and ensure to download the Clean Up zip file as well.  The Clean Up flow will ensure your SPO list does not grow too large. 
 
 ### Import Flow Package
 
