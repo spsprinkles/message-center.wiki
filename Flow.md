@@ -1,5 +1,3 @@
-## Flows
-
 ### Overview
 
 The application uses two Power Automate Flows to retrieve data from the API call and add items to the SharePoint list.  There is a separate Power Automate Flow used to clean up items older than 60 days.  The `Message Center` releases can be found [here](https://github.com/spsprinkles/message-center/releases).   Download the appropriate files for your environment and ensure to download the Clean Up zip file as well.  The Clean Up flow will ensure your SPO list does not grow too large. 

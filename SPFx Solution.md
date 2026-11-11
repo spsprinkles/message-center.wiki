@@ -1,5 +1,3 @@
-## SPFx Solution
-
 The application will require you to download the `message-center.sppkg` SPFx package.
 
 ### App Catalog
