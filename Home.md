@@ -1,5 +1,5 @@
 # Message Center
-The Message Center app is a solution that reads message center from a SharePoint list and presents it to non-admin users with an intuitive interface. This data is typically retrieved from the Graph API via Power Automate and saved to a list that all users have read access to. This data is usually refreshed on a regular schedule (15 minutes).
+The Message Center app is a SharePoint Framework (SPFx) web part. It reads Microsoft 365 Message Center posts from a SharePoint list and shows them to users in a clear, easy-to-use interface. To install it, you deploy the SPFx package to an app catalog, add the web part to a page and let the app create its SharePoint list.
 
 ![image](assets/app.png)
 
